@@ -1,0 +1,32 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio cache and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Debug symbols
+*.pdb
+
+# Database files — contain credentials, never commit these
+*.mdf
+*.ldf
+
+# NuGet
+packages/
+*.nupkg
+
+# Windows thumbnail cache
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Backup files
+*.bak
+*.tmp
